@@ -9,7 +9,7 @@ description = "How many questions an eval needs to see a loss between two versio
 readme = "README.md"
 requires-python = ">=3.12"
 license = "Apache-2.0"
-license-files = ["LICENSE"]
+license-files = ["LICENSE", "NOTICE"]
 authors = [{ name = "Zuhal Karadavut" }]
 keywords = ["llm-evaluation", "statistics", "power-analysis", "sign-test", "sample-size", "benchmarking"]
 classifiers = [
@@ -47,18 +47,19 @@ target-version = "py312"
 select = ["E", "F", "W", "I", "B", "UP", "SIM", "C4", "RET", "ARG", "BLE", "ERA", "PL", "RUF", "C90", "PTH", "DTZ", "T20"]
 
 [tool.ruff.lint.per-file-ignores]
-# The command line prints its plan.
+# The command line and runnable examples print their output.
 "howmany/__main__.py" = ["T20"]
+"examples/*" = ["T20", "PLR2004"]
 # Tests compare with numbers published elsewhere, so they are written out.
 "tests/*" = ["PLR2004"]
 
 [tool.vulture]
-paths = ["howmany", "tests"]
+paths = ["howmany", "tests", "examples", "scripts"]
 min_confidence = 60
 
 [tool.mypy]
 strict = true
-files = ["howmany", "tests"]
+files = ["howmany", "tests", "examples", "scripts"]
 
 [tool.importlinter]
 root_packages = ["howmany"]

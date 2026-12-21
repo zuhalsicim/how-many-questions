@@ -36,7 +36,14 @@ jobs:
           python-version: "3.12"
           cache: pip
           cache-dependency-path: requirements-dev.txt
-      - run: pip install -r requirements-dev.txt
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+      - name: Workflow security and spelling
+        run: |
+          uvx zizmor .github/workflows
+          uvx typos
+      - run: pip install -r requirements-dev.txt && pip install -e . --no-deps
+      - name: SPDX license headers
+        run: python scripts/check_spdx.py
       - name: Lint and format
         run: |
           ruff check .
@@ -51,5 +58,10 @@ jobs:
         env:
           PYTHONPATH: .
         run: lint-imports
+      - name: Runnable examples
+        run: |
+          for f in examples/*.py; do
+            python "$f"
+          done
       - name: Tests, the README examples included
         run: pytest -q
