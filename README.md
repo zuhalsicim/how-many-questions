@@ -15,7 +15,7 @@ pip install how-many-questions
 how-many-questions --from 59 26 1034 --questions 200
 ```
 
-## Where teams use this
+## What it is for
 
 - **Sizing CI regression gates before paying for full benchmark sweeps:** Measure the pairwise disagreement rate (`--differ`) on a short pilot run, choose the largest accuracy drop a release may tolerate (`--loss`), and compute the exact sample size needed for `80 %` or `90 %` power.
 - **Auditing underpowered green smoke tests:** Check the true detection probability of a fixed 100- or 200-item evaluation suite so an inconclusive run is flagged as `INSUFFICIENT_POWER` rather than mistaken for zero regression.
