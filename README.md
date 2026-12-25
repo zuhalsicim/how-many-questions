@@ -1,6 +1,7 @@
 # how-many-questions
 
 [![PyPI](https://img.shields.io/pypi/v/how-many-questions.svg)](https://pypi.org/project/how-many-questions/)
+[![Downloads](https://img.shields.io/pypi/dm/how-many-questions.svg)](https://pypi.org/project/how-many-questions/)
 [![Python 3.12+](https://img.shields.io/pypi/pyversions/how-many-questions.svg)](https://pypi.org/project/how-many-questions/)
 [![ci](https://github.com/zuhalsicim/how-many-questions/actions/workflows/ci.yml/badge.svg)](https://github.com/zuhalsicim/how-many-questions/actions/workflows/ci.yml)
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
