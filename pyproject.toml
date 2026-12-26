@@ -28,6 +28,8 @@ dependencies = []
 Homepage = "https://zuhalsicimkaradavut.com/projects/how-many-questions/"
 Repository = "https://github.com/zuhalsicim/how-many-questions"
 Issues = "https://github.com/zuhalsicim/how-many-questions/issues"
+ORCID = "https://orcid.org/0009-0008-0228-3282"
+Website = "https://zuhalsicimkaradavut.com/"
 
 [project.scripts]
 how-many-questions = "howmany.__main__:main"
